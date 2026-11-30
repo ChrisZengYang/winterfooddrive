@@ -40,14 +40,12 @@ function lerpHexColor(hexA, hexB, t) {
 const offset = document.querySelector(".bottom-outline").offsetHeight/2;
 
 let itemCount = 0;
-requestAnimationFrame(() => {
-  requestAnimationFrame(() => {
+
+function updateGauge() {
     document.querySelector(".top-red").style.height = Math.min(offset + items/max * (document.querySelector(".top-empty").clientHeight-offset), document.querySelector(".top-empty").clientHeight) + "px";
     document.querySelector(".top-red").style.backgroundColor = `${lerpHexColor("#00d0ff", "#ff0000", items/max)}`;
     document.querySelector(".bottom-fill").style.backgroundColor = `${lerpHexColor("#00d0ff", "#ff0000", items/max)}`;
-    
-  });
-});
+};
 
 function updateItemCount() {
   itemCount += (items-itemCount)/30;
@@ -55,4 +53,16 @@ function updateItemCount() {
   requestAnimationFrame(updateItemCount);
 }
 
+function update(count) {
+  items = count;
+  updateItemCount();
+  updateGauge();
+};
+
 updateItemCount();
+
+requestAnimationFrame(() => {
+  requestAnimationFrame(() => {
+    updateGauge();
+  });
+});
