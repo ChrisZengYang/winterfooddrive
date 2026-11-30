@@ -7,10 +7,13 @@
     </head>
     <body>
         <h1>Winter Food Drive</h1>
-        <div style="position: relative; display: flex; justify-content: center; align-items: center; height: 100vh;">
-            <div class="meter-container" style="display: flex; flex-direction: column; justify-content: center; align-items: center; height: 100%;">
+        <div style="position: relative; display: flex; justify-content: space-around; align-items: stretch; height: 120vh;">
+            <div>
+                33
+            </div>
+            <div class="meter-container">
                 <div class="goal">
-                    <h1 class="goal-text">Goal: 100 items!</h1>
+                    <h1 class="goal-text">Goal: <span id="current">0</span>/<span id="goal-items">100</span> items!</h1>
                 </div>
                 <div class="meter-top">
                     <div class="fill-container">
@@ -27,9 +30,9 @@
                     <div class="bottom-outline"></div>
                 </div>
             </div>
-            <img src="snowman.png" class="graphic" style="bottom: 0; left: 0; transform: rotate(-10deg);">
-            <img src="present.png" class="graphic" style="bottom: 0; right: 0; transform: rotate(10deg); width: 200px; height: auto;">
-            <img src="present2.png" class="graphic" style="bottom: 0; right: 100px; transform: rotate(-10deg); width: 150px; height: auto;">
+            <!--<img src="snowman.png" class="graphic" style="bottom: 0; left: 400px; transform: rotate(-10deg);">
+            <img src="present.png" class="graphic" style="bottom: 0; right: 50px; transform: rotate(10deg); width: 200px; height: auto;">
+            <img src="present2.png" class="graphic" style="bottom: 0; right: 200px; transform: rotate(-10deg); width: 150px; height: auto;">-->
         </div>
         <script src="index.js"></script>
     </body>
