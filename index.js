@@ -1,6 +1,6 @@
 let gauge = document.querySelector('.top-gauge');
 let max = 200;
-let readings = 8;
+let readings = 10;
 let step = max / readings;
 let items = 0;
 
@@ -9,10 +9,10 @@ document.querySelector("#goal-items").innerHTML = max;
 for(let i = 0; i < readings; i++) {
     let reading = gauge.insertAdjacentElement('afterbegin', document.createElement('li'));
     reading.classList.add('reading');
-    reading.innerHTML =  "_______&nbsp;&nbsp;&nbsp;" + i * step;
+    reading.innerHTML =  "_______&nbsp;&nbsp;" + i * step;
 }
 
-gauge.insertAdjacentHTML('afterbegin', `<li class="reading" style="position:absolute; top:-1rem; left:10px;">_______&nbsp;&nbsp;&nbsp;${max}</li>`);
+gauge.insertAdjacentHTML('afterbegin', `<li class="reading" style="position:absolute; top:-1rem; left:10px;">_______&nbsp;&nbsp;${max}</li>`);
 
 //Colour larping oops i mean lerping
 function lerpHexColor(hexA, hexB, t) {
