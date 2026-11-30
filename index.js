@@ -10,5 +10,5 @@ for(let i = 0; i < readings; i++) {
     reading.textContent =  "___" + i * step + "%";
 }
 
-console.log(document.querySelector(".top-red").style.height);
+document.querySelector(".top-red").style.height = 0 + "px";
 document.querySelector(".top-red").style.height = 50 + percent * 450 + "px";
