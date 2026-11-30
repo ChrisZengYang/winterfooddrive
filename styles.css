@@ -52,7 +52,7 @@ h1{
     flex-direction: column;
     justify-content: space-between;
     align-items: stretch;
-
+    padding: 0 10px;
     list-style-type: none;
 }
 
@@ -61,6 +61,8 @@ h1{
 
     display: flex;
     align-items: flex-end;
+
+    text-wrap: nowrap;
 }
 .gauge-bottom-padding{
     flex: 0 0 50px;
