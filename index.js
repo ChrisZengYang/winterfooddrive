@@ -7,7 +7,7 @@ let percent = 0.1;
 for(let i = 0; i < readings; i++) {
     let reading = gauge.insertAdjacentElement('afterbegin', document.createElement('li'));
     reading.classList.add('reading');
-    reading.textContent =  "___ " + i * step + "%";
+    reading.textContent =  "_______ " + i * step + "%";
 }
 
 requestAnimationFrame(() => {
