@@ -1,8 +1,8 @@
 let gauge = document.querySelector('.top-gauge');
 let max = 200;
-let readings = 10;
+let readings = 8;
 let step = max / readings;
-let items = 180;
+let items = -0;
 
 document.querySelector("#goal-items").innerHTML = max;
 
@@ -11,6 +11,8 @@ for(let i = 0; i < readings; i++) {
     reading.classList.add('reading');
     reading.innerHTML =  "_______&nbsp;&nbsp;&nbsp;" + i * step;
 }
+
+gauge.insertAdjacentHTML('afterbegin', `<li class="reading" style="position:absolute; top:-1rem; left:10px;">_______&nbsp;&nbsp;&nbsp;${max}</li>`);
 
 //Colour larping oops i mean lerping
 function lerpHexColor(hexA, hexB, t) {
@@ -34,20 +36,21 @@ function lerpHexColor(hexA, hexB, t) {
   return `#${((1 << 24) + (r << 16) + (g << 8) + b).toString(16).slice(1)}`;
 }
 
+
 const offset = document.querySelector(".bottom-outline").offsetHeight/2;
 
 let itemCount = 0;
 requestAnimationFrame(() => {
   requestAnimationFrame(() => {
-    document.querySelector(".top-red").style.height = offset + items/max * (document.querySelector(".top-empty").clientHeight-offset) + "px";
-    document.querySelector(".top-red").style.backgroundColor = `rgb(${lerpHexColor("#00d0ff", "#ff0000", items/max)})`;
-    document.querySelector(".bottom-fill").style.backgroundColor = `rgb(${lerpHexColor("#00d0ff", "#ff0000", items/max)})`;
+    document.querySelector(".top-red").style.height = Math.min(offset + items/max * (document.querySelector(".top-empty").clientHeight-offset), document.querySelector(".top-empty").clientHeight) + "px";
+    document.querySelector(".top-red").style.backgroundColor = `${lerpHexColor("#00d0ff", "#ff0000", items/max)}`;
+    document.querySelector(".bottom-fill").style.backgroundColor = `${lerpHexColor("#00d0ff", "#ff0000", items/max)}`;
     
   });
 });
 
 function updateItemCount(newCount) {
-  itemCount += (items-itemCount)/20;
+  itemCount += (items-itemCount)/30;
   document.querySelector("#current").innerHTML = Math.round(itemCount);
   requestAnimationFrame(updateItemCount);
 }
