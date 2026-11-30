@@ -49,10 +49,10 @@ requestAnimationFrame(() => {
   });
 });
 
-function updateItemCount(newCount) {
+function updateItemCount() {
   itemCount += (items-itemCount)/30;
   document.querySelector("#current").innerHTML = Math.round(itemCount);
   requestAnimationFrame(updateItemCount);
 }
 
-updateItemCount(items);
+updateItemCount();
