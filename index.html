@@ -91,7 +91,6 @@
         </template>
         <script>
             let isMobile = window.matchMedia('(max-width: 768px)').matches;
-            isMobile = true;
             const templateId = isMobile ? 'mobile-html' : 'desktop-html';
             const template = document.getElementById(templateId);
             const clone = template.content.cloneNode(true);
