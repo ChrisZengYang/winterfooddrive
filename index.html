@@ -3,7 +3,7 @@
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
-        
+
         <title>Winter Food Drive</title>
         <link rel="stylesheet" href="styles.css">
         <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -54,45 +54,47 @@
             <div style="position: relative; display: flex; flex-direction: column; justify-content: space-around; align-items: stretch; height:90vh;">
                 
                 <h1>Winter Food Drive 2026</h1><br>
-                <div class="meter-container">
-                <div class="goal" style="margin-bottom: 50px;">
-                    <h1 class="goal-text"><span id="current">0</span> / <span id="goal-items">100</span> items!</h1><br>
-                    <p style="margin: 0; text-align: center;"><i>Last updated: <span id="last-updated">N / A</span></i></p>
-                </div>
-                <div class="meter-top">
-                    <div class="fill-container">
-                        <div class="top-empty"></div>
-                        <div class="top-red"></div>
+                <div class="meter-container" style="position: relative;">
+                    <div class="goal" style="margin-bottom: 50px;">
+                        <h1 class="goal-text"><span id="current">0</span> / <span id="goal-items">100</span> items!</h1><br>
+                        <p style="margin: 0; text-align: center;"><i>Last updated: <span id="last-updated">N / A</span></i></p>
                     </div>
-                    
-                    <ul class="top-gauge">
-                        <li class="reading gauge-bottom-padding"></li>
+                    <div class="meter-top">
+                        <div class="fill-container">
+                            <div class="top-empty"></div>
+                            <div class="top-red"></div>
+                        </div>
+                        
+                        <ul class="top-gauge">
+                            <li class="reading gauge-bottom-padding"></li>
+                        </ul>
+                    </div>
+                    <div class="meter-bottom">
+                        <div class="bottom-fill"></div>
+                        <div class="bottom-outline"></div>
+                    </div>
+
+                    <img src="present.png" class="graphic" style="width: 20vw; height: auto; bottom: 0; right: 100px; transform: rotate(10deg);">
+                    <img src="present2.png" class="graphic" style="width: 20vw; height: auto; bottom: 0; left: 100px; transform: rotate(-10deg);">
+                </div>
+                <div class="sidebar" style="position:relative;">
+                    <h2>Help us reach our goal!</h2>
+                    <br>
+                    <p>Collect food items for those in need this winter. Some things we accept:</p>
+                    <ul>
+                        <li>Canned goods</li>
+                        <li>Non-perishable items</li>
                     </ul>
+                    <br><br>
+                    <p>We are currently accepting donations at the front of the office.</p>
+
+                    <img src="snowman.png" class="graphic" style="width: 30vw; height: auto; bottom: -100px; right: 0px; transform: rotate(-10deg);">
                 </div>
-                <div class="meter-bottom">
-                    <div class="bottom-fill"></div>
-                    <div class="bottom-outline"></div>
-                </div>
-            </div>
-            <div class="sidebar">
-                <h2>Help us reach our goal!</h2>
-                <br>
-                <p>Collect food items for those in need this winter. Some things we accept:</p>
-                <ul>
-                    <li>Canned goods</li>
-                    <li>Non-perishable items</li>
-                </ul>
-                <br><br>
-                <p>We are currently accepting donations at the front of the office.</p>
-            </div>
-            
-            <img src="snowman.png" class="graphic" style="width: 300px; height: auto; bottom: -525px; right: 0px; transform: rotate(-10deg);">
-            <img src="present.png" class="graphic" style="width: 200px; height: auto; bottom: 0; right: 100px; transform: rotate(10deg);">
-            <img src="present2.png" class="graphic" style="width: 150px; height: auto; bottom: 0; left: 100px; transform: rotate(-10deg);">
             </div>
         </template>
         <script>
             let isMobile = window.matchMedia('(max-width: 768px)').matches;
+            
             const templateId = isMobile ? 'mobile-html' : 'desktop-html';
             const template = document.getElementById(templateId);
             const clone = template.content.cloneNode(true);
