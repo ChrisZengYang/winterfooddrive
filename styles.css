@@ -130,6 +130,7 @@ h1{
 
 
 .sidebar{
+    flex: 1;
     background-color: rgb(173, 255, 245);
     padding: 50px 50px;
     border-radius: 50px;
