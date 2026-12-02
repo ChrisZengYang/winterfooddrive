@@ -2,7 +2,7 @@ let gauge = document.querySelector('.top-gauge');
 let max = 200;
 let readings = 10;
 let step = max / readings;
-let items = 3;
+let items = 4;
 
 document.querySelector("#goal-items").innerHTML = max;
 document.querySelector("#last-updated").innerHTML = "December 1st, 8:37 AM";
