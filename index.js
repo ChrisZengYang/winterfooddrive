@@ -5,7 +5,7 @@ let step = max / readings;
 let items = 6;
 
 document.querySelector("#goal-items").innerHTML = max;
-document.querySelector("#last-updated").innerHTML = "December 3rd, 9:45 AM";
+document.querySelector("#last-updated").innerHTML = "December 4th, 8:07 PM";
 
 for(let i = 0; i < readings; i++) {
     let reading = gauge.insertAdjacentElement('afterbegin', document.createElement('li'));
