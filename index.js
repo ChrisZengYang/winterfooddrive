@@ -2,10 +2,10 @@ let gauge = document.querySelector('.top-gauge');
 let max = 200;
 let readings = 10;
 let step = max / readings;
-let items = 15;
+let items = 30;
 
 document.querySelector("#goal-items").innerHTML = max;
-document.querySelector("#last-updated").innerHTML = "December 11th, 11:05 AM";
+document.querySelector("#last-updated").innerHTML = "December 14th, 9:46 AM";
 
 for(let i = 0; i < readings; i++) {
     let reading = gauge.insertAdjacentElement('afterbegin', document.createElement('li'));
